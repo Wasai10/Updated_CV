@@ -64,10 +64,10 @@ export default function AboutMe() {
                 bigger love for technology. 🔥
               </p>
               <p>
-                I'm currently an IT student at{" "}
+                I'm an Information Technology graduate of{" "}
                 <span className="text-foreground font-medium">KCA University</span> (2024–2026),
-                diving deep into frontend development, databases, networking, and programming. What
-                started as curiosity quickly became a calling.
+                with a strong foundation in frontend development, databases, networking, and
+                programming. What started as curiosity quickly became a calling.
               </p>
               <p>
                 I'm a{" "}

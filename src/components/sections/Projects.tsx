@@ -32,7 +32,7 @@ const projectsList: Project[] = [
     subtitle: "elimutrees.education.go.ke",
     category: "Featured Project",
     description:
-      "School tree-planting monitoring website supporting Kenya's greener future. Features nationwide school tree tracking, environmental metrics, county-level data, and green initiative analytics.",
+      "Ministry of Education team project for monitoring school tree planting across Kenya. Contributed frontend design and mobile frontend design for tracking nationwide green initiatives.",
     tags: ["Education", "Tree Planting", "Monitoring System", "Web Platform", "Kenya"],
     image: "/images/projects/elimu-trees.png",
     liveUrl: "https://elimutrees.education.go.ke/",
@@ -43,7 +43,7 @@ const projectsList: Project[] = [
     subtitle: "kplp.education.go.ke",
     category: "Featured Project",
     description:
-      "Education platform for school protection, hazard monitoring, and emergency management across Kenya. Comprehensive platform for managing school risk profiles, incident alerts, and student safety.",
+      "Ministry of Education team project for disaster management, school protection, hazard monitoring, and alerts across Kenya. Contributed frontend design and mobile frontend design.",
     tags: ["Education", "Emergency Management", "School Protection", "Hazard Monitoring", "Ministry of Education"],
     image: "/images/projects/education-emergency.png",
     liveUrl: "https://kplp.education.go.ke/",
@@ -61,7 +61,7 @@ const projectsList: Project[] = [
   },
   {
     title: "Wallpaper Homes Kenya",
-    subtitle: "Interior Decor & E-Commerce Showcase",
+    subtitle: "Interior Decor Showcase (In Progress)",
     category: "Commercial Website",
     description:
       "Modern product showcase and client booking website for luxury wallpapers and residential interior decor services across Kenya, featuring interactive galleries and consultation inquiries.",
@@ -71,7 +71,7 @@ const projectsList: Project[] = [
   },
   {
     title: "Wasai Mjomba Portfolio",
-    subtitle: "wasai.dev",
+    subtitle: "wasai-portfolio.vercel.app",
     category: "Personal Portfolio",
     description:
       "Personal developer portfolio built with React 19, TypeScript, and Tailwind CSS v4 to showcase web development projects, IT expertise, and creative media work.",

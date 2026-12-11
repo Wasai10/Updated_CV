@@ -4,7 +4,7 @@ const proofs = [
     tag: "Core Strength",
     description:
       "Engineering full-stack web applications from interactive frontend interfaces to server-side architectures, featuring seamless API communication and responsive user experiences.",
-    skills: ["React.js", "JavaScript", "PHP", "Laravel", "Node.js", "Tailwind CSS"],
+    skills: ["React.js", "JavaScript", "TypeScript", "PHP", "Laravel", "Node.js", "Tailwind CSS"],
   },
   {
     domain: "Backend Engineering & REST APIs",
@@ -31,8 +31,8 @@ const proofs = [
     domain: "Impactful EdTech & Public Systems",
     tag: "Field-Tested Impact",
     description:
-      "Direct technical experience contributing to national platforms with the Ministry of Education, UNICEF, and Save the Children—including Student Data Verification (SDV) and emergency monitoring.",
-    skills: ["MoE Intern", "UNICEF", "Save the Children", "SDV Platform", "EEMS"],
+      "Direct technical experience contributing to national platforms with the Ministry of Education and Save the Children—including Student Data Verification (SDV), ElimuTrees, and EEMS.",
+    skills: ["MoE Intern", "Save the Children", "SDV Platform", "ElimuTrees", "EEMS"],
   },
   {
     domain: "Modern Dev Tools & Media Production",
@@ -56,7 +56,7 @@ export default function DomainProof() {
           </h2>
           <p className="text-muted-foreground text-sm max-w-2xl mx-auto leading-relaxed">
             Proficiencies forged through rigorous IT training at KCA University and practical software
-            engineering contributions for the Ministry of Education, UNICEF, and Save the Children.
+            engineering contributions for the Ministry of Education and Save the Children.
           </p>
         </div>
 

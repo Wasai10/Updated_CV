@@ -42,14 +42,15 @@ export default function Home() {
               A short <span className="text-foreground font-semibold">5'1</span> girl with a{" "}
               <span className="text-foreground font-semibold">huge personality</span> and an even
               bigger passion for engineering reliable digital solutions. Proficient in React, PHP, Laravel,
-              Node.js, and databases, with hands-on project experience across the Ministry of Education,
-              UNICEF, and Save the Children. 🚀
+              Node.js, and databases, with hands-on project experience across the Ministry of Education
+              and Save the Children. 🚀
             </p>
 
             {/* Quick tool badges */}
             <div className="flex flex-wrap gap-2 pt-1">
               {[
                 "React.js",
+                "TypeScript",
                 "PHP",
                 "Laravel",
                 "Node.js",
@@ -96,7 +97,7 @@ export default function Home() {
             {/* Quick stats */}
             <div className="flex gap-8 pt-2">
               {[
-                ["KCA University", "Currently Enrolled"],
+                ["KCA University", "IT Graduate"],
                 ["Frontend & Full Stack", "Core Strength"],
                 ["6+", "Projects Built"],
               ].map(([val, label]) => (

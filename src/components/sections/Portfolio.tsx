@@ -1,5 +1,3 @@
-import { useState, useEffect, useRef } from "react";
-
 const DownloadIcon = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-4 h-4">
     <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
@@ -9,81 +7,42 @@ const DownloadIcon = () => (
 );
 
 const skills = [
-  { name: "React.js & JavaScript", level: 90 },
-  { name: "PHP & Laravel", level: 85 },
-  { name: "Node.js & Express.js", level: 82 },
-  { name: "MySQL & Prisma ORM", level: 85 },
-  { name: "HTML5, CSS3 & Tailwind CSS", level: 92 },
-  { name: "REST APIs & JWT Authentication", level: 80 },
-  { name: "AI & Machine Learning Fundamentals", level: 72 },
-  { name: "Git, GitHub & Dev Tools", level: 88 },
+  "React.js, JavaScript & TypeScript",
+  "PHP & Laravel",
+  "Node.js & Express.js",
+  "MySQL, SQL & Prisma ORM",
+  "HTML5, CSS3, Tailwind & Bootstrap",
+  "REST APIs & JWT Authentication",
+  "AI & Machine Learning Fundamentals",
+  "Git, GitHub, Networking & IT Support",
 ];
 
 const achievements = [
   {
     title: "Jet Ministries Website (Flagship Project)",
-    desc: "Built a full-stack ministry website with React, Node.js, Express.js, Prisma ORM, and MySQL featuring responsive design, authentication, events management, and API integration.",
+    desc: "Built a full-stack ministry website with React, Node.js, Express.js, Prisma ORM, and MySQL featuring responsive design, authentication, events management, gallery, and backend API integration.",
   },
   {
     title: "Student Data Verification (SDV)",
-    desc: "Helped develop a student verification system with React, Node.js, and MySQL to identify duplicate/ghost learners and improve national funding accuracy.",
+    desc: "Developed features for the Student Data Verification System (React, Node.js, MySQL) to verify student records, identify duplicate and ghost learners, and improve government funding accuracy.",
   },
   {
-    title: "Anticipatory Action System",
-    desc: "Developed platform features supporting weather-risk monitoring and incident reporting for schools under the Ministry of Education.",
+    title: "ElimuTrees & EEMS (Team Projects)",
+    desc: "Contributed frontend design and mobile frontend design for the Ministry of Education's school tree-planting platform (ElimuTrees) and Education Emergency Management System (EEMS).",
   },
   {
     title: "Innovation Workshops — Save the Children",
-    desc: "Participated in technology and innovation workshops focused on developing digital solutions for education and positive community impact.",
+    desc: "Participated in technology and innovation workshops focused on digital solutions for education and community impact.",
   },
   {
     title: "Database Modeling & Prisma ORM",
     desc: "Designed structured relational databases, normalization schemas, and persistent queries using MySQL, SQL, and Prisma ORM.",
   },
   {
-    title: "Modern Responsive Web Applications",
-    desc: "Engineered responsive web applications and landing pages with clean UI, accessible layouts, and modern CSS/Tailwind frameworks.",
+    title: "Freelance Web Development & Responsive Apps",
+    desc: "Build portfolio websites for clients and engineer responsive web applications with clean UI, accessible layouts, and modern frameworks.",
   },
 ];
-
-interface SkillBarProps {
-  name: string;
-  level: number;
-}
-
-function SkillBar({ name, level }: SkillBarProps) {
-  const [width, setWidth] = useState(0);
-  const ref = useRef(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setWidth(level);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.3 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [level]);
-
-  return (
-    <div ref={ref} className="space-y-1.5">
-      <div className="flex justify-between text-sm">
-        <span className="font-medium text-foreground">{name}</span>
-        <span className="text-muted-foreground">{level}%</span>
-      </div>
-      <div className="h-2 bg-muted rounded-full overflow-hidden">
-        <div
-          className="h-full bg-primary rounded-full transition-all duration-1000 ease-out"
-          style={{ width: `${width}%` }}
-        />
-      </div>
-    </div>
-  );
-}
 
 export default function Portfolio() {
   return (
@@ -123,10 +82,11 @@ export default function Portfolio() {
             </div>
 
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Motivated IT student at KCA University with hands-on experience in full-stack development,
-              Artificial Intelligence, and Machine Learning fundamentals. Proficient in React, Node.js,
-              PHP, Laravel, JavaScript, HTML, CSS, SQL, MySQL, Prisma ORM, and Git. Completed internships
-              with the Ministry of Education, UNICEF, and Save the Children.
+              Motivated Information Technology graduate of KCA University with hands-on experience in
+              full-stack development, Artificial Intelligence, and Machine Learning fundamentals.
+              Proficient in React, Node.js, PHP, Laravel, JavaScript, HTML, CSS, SQL, MySQL, Prisma
+              ORM, and Git. Completed internships with the Ministry of Education and Save the
+              Children.
             </p>
 
             {/* Skills */}
@@ -134,9 +94,17 @@ export default function Portfolio() {
               <h4 className="font-semibold text-foreground mb-4 text-sm uppercase tracking-wide">
                 Technical Proficiencies
               </h4>
-              <div className="space-y-3">
-                {skills.map((s) => (
-                  <SkillBar key={s.name} {...s} />
+              <div className="grid sm:grid-cols-2 gap-2.5">
+                {skills.map((skill) => (
+                  <div
+                    key={skill}
+                    className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-muted/60 border border-border/60 hover:border-primary/40 transition-colors"
+                  >
+                    <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
+                    <span className="text-xs sm:text-sm font-medium text-foreground leading-snug">
+                      {skill}
+                    </span>
+                  </div>
                 ))}
               </div>
             </div>
@@ -151,10 +119,12 @@ export default function Portfolio() {
                 <div>
                   <p className="font-semibold text-foreground text-sm">KCA University</p>
                   <p className="text-muted-foreground text-xs">
-                    Diploma in Information Technology (2024 – Present)
+                    Diploma in Information Technology (Sep 2024 – Nov 2026)
                   </p>
                   <p className="text-muted-foreground text-xs mt-1">
-                    Relevant Coursework: Software Engineering, Web Development, Databases, Computer Networks, Operating Systems, AI.
+                    Relevant Coursework: Software Engineering, Web Design and Development, Database
+                    Systems, Operating Systems, System Analysis and Design, Data Structures and
+                    Algorithms, Java Programming, Network Design and Setup, Structured Cabling, AI.
                   </p>
                 </div>
               </div>

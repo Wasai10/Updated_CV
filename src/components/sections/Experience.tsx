@@ -25,7 +25,7 @@ const journeyCards: JourneyCard[] = [
     category: "Academic Foundation",
     title: "My Academic Journey",
     institution: "KCA University",
-    period: "September 2024 – June 2026",
+    period: "September 2024 – November 2026",
     image: "/images/experience/kca-journey.jpg",
     imageAlt: "Wasai Mjomba at KCA University",
     imagePosition: "object-top",
