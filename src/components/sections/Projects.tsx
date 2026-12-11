@@ -51,12 +51,13 @@ const projectsList: Project[] = [
   },
   {
     title: "Jet Ministries Website",
-    subtitle: "Flagship Full-Stack Platform",
+    subtitle: "jetinternationalministries.org",
     category: "Flagship Full-Stack",
     description:
       "Built a full-stack ministry website with React, Node.js, Express.js, Prisma ORM, and MySQL featuring responsive design, secure authentication, dynamic events management, photo gallery, and backend API integration.",
     tags: ["React", "Node.js", "Express.js", "Prisma ORM", "MySQL", "REST APIs"],
     image: "/images/projects/jet-ministry.png",
+    liveUrl: "https://jetinternationalministries.org",
     featured: false,
   },
   {
